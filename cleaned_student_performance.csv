@@ -1,0 +1,11 @@
+Student_ID,Name,Gender,Department,Maths,Science,English,Attendance,Average_Marks
+101,Aarav,Male,Data Science,85,88,82,92,85.0
+102,Priya,Female,Computer Science,92,95,89,96,92.0
+103,Rahul,Male,Data Science,78,80,75,85,77.66666666666667
+104,Ananya,Female,Computer Science,88,91,86,90,88.33333333333333
+105,Rohan,Male,Data Science,95,93,90,98,92.66666666666667
+106,Simran,Female,Computer Science,76,84,79,82,79.66666666666667
+107,Vivek,Male,Data Science,89,87,91,94,89.0
+108,Neha,Female,Computer Science,94,96,92,97,94.0
+109,Karan,Male,Data Science,72,75,70,78,72.33333333333333
+110,Isha,Female,Computer Science,86,89,88,91,87.66666666666667
